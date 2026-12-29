@@ -69,8 +69,11 @@ A full-stack MERN web application that works as a local business directory. Visi
 ### Offers
 ![Offers page](screenshots/profinder-offers-view.png)
 
-### Book Service
+### Services View
 ![Book Service page](screenshots/profinder-services-view.png)
+
+### Book Service
+![Book Service page](screenshots/profinder-book-service-view.png)
 
 ### Admin
 ![Admin login](screenshots/profinder-admin-login.png)
