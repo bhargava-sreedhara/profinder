@@ -58,29 +58,28 @@ A full-stack MERN web application that works as a local business directory. Visi
 ### Home
 
 ## Home
-<img src="screenshots/profinder-home-1.png" alt="ProFinder home 1" width="700" />
+<img src="screenshots/profinder-home-1.png" alt="ProFinder home 1" width="550" />
 
 ## Home
-![ProFinder home 2](screenshots/profinder-home-2.png)
+<img src="screenshots/profinder-home-2.png" alt="ProFinder home 2" width="550" />
 
 ## Home
-![ProFinder home 3](screenshots/profinder-home-3.png)
+<img src="screenshots/profinder-home-3.png" alt="ProFinder home 3" width="550" />
 
 ### Offers
-![Offers page](screenshots/profinder-offers-view.png)
+<img src="screenshots/profinder-offers-view.png" alt="ProFinder Offers View" width="550" />
 
 ### Services View
-![Book Service page](screenshots/profinder-services-view.png)
+<img src="screenshots/profinder-services-view.png" alt="Book Service page" width="550" />
 
 ### Book Service
-![Book Service page](screenshots/profinder-book-service-view.png)
+<img src="screenshots/profinder-book-service-view.png" alt="Book Service page" width="550" />
 
 ### Admin
-![Admin login](screenshots/profinder-admin-login.png)
+<img src="screenshots/profinder-home-1.png" alt="Admin login" width="550" />
 
 ## Admin Service Provider
-![Admin Add Service Provider](screenshots/profinder-admin-view.png)
-
+<img src="screenshots/profinder-home-1.png" alt="Admin Add Service Provider" width="550" />
 
 ## Project Structure
 
