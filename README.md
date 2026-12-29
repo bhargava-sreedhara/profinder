@@ -56,10 +56,14 @@ A full-stack MERN web application that works as a local business directory. Visi
 ## Screenshots
 
 ### Home
+
+## Home
 ![ProFinder home 1](screenshots/profinder-home-1.png)
 
+## Home
 ![ProFinder home 2](screenshots/profinder-home-2.png)
 
+## Home
 ![ProFinder home 3](screenshots/profinder-home-3.png)
 
 ### Offers
@@ -71,6 +75,7 @@ A full-stack MERN web application that works as a local business directory. Visi
 ### Admin
 ![Admin login](screenshots/profinder-admin-login.png)
 
+## Admin Service Provider
 ![Admin Add Service Provider](screenshots/profinder-admin-view.png)
 
 
