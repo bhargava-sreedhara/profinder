@@ -58,7 +58,7 @@ A full-stack MERN web application that works as a local business directory. Visi
 ### Home
 
 ## Home
-![ProFinder home 1](screenshots/profinder-home-1.png)
+<img src="screenshots/profinder-home-1.png" alt="ProFinder home 1" width="700" />
 
 ## Home
 ![ProFinder home 2](screenshots/profinder-home-2.png)
