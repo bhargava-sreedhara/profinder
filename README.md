@@ -58,28 +58,28 @@ A full-stack MERN web application that works as a local business directory. Visi
 ### Home
 
 ## Home
-<img src="screenshots/profinder-home-1.png" alt="ProFinder home 1" width="550" />
+<img src="screenshots/profinder-home-1.png" alt="ProFinder home 1" width="600" />
 
 ## Home
-<img src="screenshots/profinder-home-2.png" alt="ProFinder home 2" width="550" />
+<img src="screenshots/profinder-home-2.png" alt="ProFinder home 2" width="600" />
 
 ## Home
-<img src="screenshots/profinder-home-3.png" alt="ProFinder home 3" width="550" />
+<img src="screenshots/profinder-home-3.png" alt="ProFinder home 3" width="600" />
 
 ### Offers
-<img src="screenshots/profinder-offers-view.png" alt="ProFinder Offers View" width="550" />
+<img src="screenshots/profinder-offers-view.png" alt="ProFinder Offers View" width="600" />
 
 ### Services View
-<img src="screenshots/profinder-services-view.png" alt="Book Service page" width="550" />
+<img src="screenshots/profinder-services-view.png" alt="Book Service page" width="600" />
 
 ### Book Service
-<img src="screenshots/profinder-book-service-view.png" alt="Book Service page" width="550" />
+<img src="screenshots/profinder-book-service-view.png" alt="Book Service page" width="600" />
 
 ### Admin
-<img src="screenshots/profinder-home-1.png" alt="Admin login" width="550" />
+<img src="screenshots/profinder-admin-login.png" alt="Admin login" width="600" />
 
 ## Admin Service Provider
-<img src="screenshots/profinder-home-1.png" alt="Admin Add Service Provider" width="550" />
+<img src="screenshots/profinder-admin-view.png" alt="Admin Add Service Provider" width="500" />
 
 ## Project Structure
 
